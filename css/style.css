@@ -1,0 +1,55 @@
+:root {
+  --hero-overlay: rgba(13, 110, 253, 0.85);
+}
+
+body {
+  background-color: #f8f9fa;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  flex: 1;
+}
+
+.hero-section {
+  background: linear-gradient(var(--hero-overlay), var(--hero-overlay)),
+    url('https://images.unsplash.com/photo-1484417894907-623942c8ee29?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+  min-height: 70vh;
+}
+
+.carousel-img {
+  height: 420px;
+  object-fit: cover;
+}
+
+.profile-img {
+  width: 170px;
+  height: 170px;
+  object-fit: cover;
+}
+
+.navbar .nav-link.active {
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 6px;
+}
+
+.card {
+  border: 0;
+}
+
+footer a {
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 767px) {
+  .carousel-img {
+    height: 260px;
+  }
+}
